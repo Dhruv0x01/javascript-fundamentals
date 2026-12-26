@@ -1,0 +1,9 @@
+.myBtns{
+    font-size: 4rem;
+    margin: 20px;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 15px;
+    background-color: hsl(204, 79%, 59%);
+    color: white;
+}

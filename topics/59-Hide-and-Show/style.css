@@ -1,0 +1,17 @@
+#myBtn{
+    display: block;
+    margin-inline: auto;
+    font-size: 2rem;
+}
+
+#container{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+
+#container img{
+    flex-shrink: 0;
+    width: auto;
+    height: 400px;
+}
