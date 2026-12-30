@@ -37,7 +37,7 @@ myBtn.addEventListener("click", event => {
 
 
 
-/*
+
 myBtn.addEventListener("mouseover", event => {
     event.target.classList.add("hover");
 });
@@ -45,7 +45,7 @@ myBtn.addEventListener("mouseover", event => {
 myBtn.addEventListener("mouseout", event => {
     event.target.classList.remove("hover");
 });
-*/
+
 
 
 /*
@@ -89,7 +89,7 @@ myH1.addEventListener("click", event => {
 
 
 let buttons = document.querySelectorAll(".myButtons");
-/*
+
 buttons.forEach(button => {
     button.classList.add("enabled");
 });
@@ -97,7 +97,7 @@ buttons.forEach(button => {
 buttons.forEach(button => {
     button.classList.remove("enabled");
 });
-*/
+
 
 
 
@@ -118,7 +118,7 @@ buttons.forEach(button => {
 
 
 
-/*
+
 buttons.forEach(button => {
     button.addEventListener("mouseover", event => {
         event.target.classList.toggle("hover");
@@ -130,7 +130,6 @@ buttons.forEach(button => {
         event.target.classList.toggle("hover");
     });
 });
-*/
 
 
 
